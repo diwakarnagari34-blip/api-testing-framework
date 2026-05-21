@@ -1,0 +1,22 @@
+{
+  "name": "api-testing-framework",
+  "version": "1.0.0",
+  "description": "TypeScript API test automation framework with schema validation and CI/CD",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:users": "npx playwright test src/tests/users.api.spec.ts",
+    "test:auth": "npx playwright test src/tests/auth.api.spec.ts",
+    "report": "npx playwright show-report",
+    "lint": "eslint src/ --ext .ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "ajv": "^8.16.0",
+    "typescript": "^5.5.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0"
+  },
+  "author": "Diwakar",
+  "license": "MIT"
+}
